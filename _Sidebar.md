@@ -1,2 +1,2 @@
 [Syllabus](Syllabus)
-References
+[Home](home)
